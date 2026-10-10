@@ -49,3 +49,28 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Android / Gradle / Java
+**/android/local.properties
+**/android/.gradle/
+**/android/captures/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/**/GeneratedPluginRegistrant.java
+*.apk
+*.aab
+*.ap_
+*.dex
+*.jks
+*.keystore
+key.properties
+
+# OS / Editor / Tooling
+Thumbs.db
+Desktop.ini
+.vscode/
+.agents/
+.recall/
+.ui-diff/
+skills-lock.json
+rust/target/
